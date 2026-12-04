@@ -1,0 +1,317 @@
+{
+ "version": "independent_faq_v1",
+ "n_raw": 42,
+ "questions": [
+  {
+   "id": "FAQ00",
+   "group": "FAQ00",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMFBY",
+   "question": "I'm a tenant farmer without formal land ownership documents. Can I still apply for crop insurance under PMFBY if I can prove I cultivate the land?",
+   "official_answer": "Yes, tenant farmers and sharecroppers can apply with a valid land tenure agreement. You must provide evidence of your cultivation rights through state-recognized documents or agreements.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmfby",
+   "gold_source_docs": [
+    "OperationalGuidelines_PMFBY_Hindi",
+    "pmfby"
+   ],
+   "primary_key_phrases": [
+    "tenant farmers"
+   ]
+  },
+  {
+   "id": "FAQ01",
+   "group": "FAQ01",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMFBY",
+   "question": "My crops were damaged by unseasonal rains after harvesting while drying in the field. Does PMFBY cover such losses?",
+   "official_answer": "Coverage is available for up to 14 days post-harvest for crops kept in \"cut & spread\" condition in the field, specifically for damage from cyclonic/unseasonal rains. You must report the damage immediately.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmfby",
+   "gold_source_docs": [
+    "OperationalGuidelines_PMFBY_Hindi",
+    "pmfby"
+   ],
+   "primary_key_phrases": [
+    "14 days"
+   ]
+  },
+  {
+   "id": "FAQ07",
+   "group": "FAQ07",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "KCC",
+   "question": "What is the interest rate applicable on the KCC ?",
+   "official_answer": "The interest rate will be left to the discretion of the bank. However, according to the KCC circular dated 20 April 2012, the interest rate is 7% p.a. on short-term credit with a Rs.3 lakh upper limit on the principal amount.",
+   "source_url": "https://www.myscheme.gov.in/schemes/kcc",
+   "gold_source_docs": [
+    "KCC englsih 2",
+    "doc2026311820401"
+   ],
+   "primary_key_phrases": [
+    "discretion of the bank"
+   ]
+  },
+  {
+   "id": "FAQ08",
+   "group": "FAQ08",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "KCC",
+   "question": "What are the Security norms for financing under Kisan credit card",
+   "official_answer": "For limits upto Rs.1.60 lakh & limts up to Rs.3 lakh (in case of tie up), security is the hypothecation of crops. For limits above the specified norms, mortgage of land/ or third party guarantee in addition to hypothecated crops / asset",
+   "source_url": "https://www.myscheme.gov.in/schemes/kcc",
+   "gold_source_docs": [
+    "KCC englsih 2",
+    "doc2026311820401"
+   ],
+   "primary_key_phrases": [
+    "hypothecation of crops"
+   ]
+  },
+  {
+   "id": "FAQ09",
+   "group": "FAQ09",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "KCC",
+   "question": "What are benefits provided by Govt of India to improve finance under KCC",
+   "official_answer": "The interest subvention @2% and prompt repayment incentive benefit @3% on KCC\nloan (i.e. crop loan+ working capital loan for animal husbandry and fisheries) will be available on an overall limit of Rs. 3 lakh per annum and subject to a maximum limit of Rs. 2 lakh per farmer involved in activities only related to animal husbandry and / or fisheries.",
+   "source_url": "https://www.myscheme.gov.in/schemes/kcc",
+   "gold_source_docs": [
+    "KCC englsih 2",
+    "doc2026311820401"
+   ],
+   "primary_key_phrases": [
+    "prompt repayment incentive"
+   ]
+  },
+  {
+   "id": "FAQ15",
+   "group": "FAQ15",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "MGNREGA",
+   "question": "Will The Wage Be Paid Monthly, Weekly Or On Daily Basis?",
+   "official_answer": "The disbursement of daily wages shall be made on a weekly basis or in any case not later than a fortnight after the date on which such work was done.",
+   "source_url": "https://www.myscheme.gov.in/schemes/mgnrega",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013"
+   ],
+   "primary_key_phrases": [
+    "on a weekly basis"
+   ]
+  },
+  {
+   "id": "FAQ20",
+   "group": "FAQ20",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PM_VISHWAKARMA",
+   "question": "Which documents are required to be provided during registration on PM Vishwakarma portal?",
+   "official_answer": "Aadhaar, Mobile number, Bank details, Ration card mandatory for the registration.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmv",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed"
+   ],
+   "primary_key_phrases": [
+    "aadhaar mobile number bank details ration card"
+   ]
+  },
+  {
+   "id": "FAQ21",
+   "group": "FAQ21",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PM_VISHWAKARMA",
+   "question": "What is the amount of initial loan under the scheme?",
+   "official_answer": "The initial collateral free ‘Enterprise Development Loan’ is up to Rs 1,00,000 for a tenure of 18 months.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmv",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed"
+   ],
+   "primary_key_phrases": [
+    "18 months"
+   ]
+  },
+  {
+   "id": "FAQ22",
+   "group": "FAQ22",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PM_VISHWAKARMA",
+   "question": "When will an applicant become eligible for the second tranche of a loan under the PM Vishwakarma scheme if they have already utilized the first tranche of the loan?",
+   "official_answer": "The second Loan Tranche of upto Rs. 2,00,000/- will be available to skilled beneficiaries who maintain a standard loan account and have adopted digital transactions in their business or have undergone Advanced Skill Training.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmv",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed"
+   ],
+   "primary_key_phrases": [
+    "standard loan account and have adopted digital transactions"
+   ]
+  },
+  {
+   "id": "FAQ23",
+   "group": "FAQ23",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PM_VISHWAKARMA",
+   "question": "Do applicant need to give any collateral to avail loan facility under this scheme?",
+   "official_answer": "No collateral security is required.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmv",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed"
+   ],
+   "primary_key_phrases": [
+    "collateral"
+   ]
+  },
+  {
+   "id": "FAQ24",
+   "group": "FAQ24",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PM_VISHWAKARMA",
+   "question": "What is the rate and amount of interest subvention in the scheme?",
+   "official_answer": "Concessional rate of interest chargeable from beneficiaries for loans will be fixed at 5%. The interest subvention by the Government of India will be to an extent of 8% and provided upfront to the banks.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmv",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed"
+   ],
+   "primary_key_phrases": [
+    "to an extent of 8%"
+   ]
+  },
+  {
+   "id": "FAQ25",
+   "group": "FAQ25",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMKVY",
+   "question": "What will be the coverage of Accidental Insurance?",
+   "official_answer": "Every certified candidate will be provided with three-year accidental insurance (Kaushal Bima) of Rs. 2 lakhs.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmkvy-stt",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy"
+   ],
+   "primary_key_phrases": [
+    "every certified candidate will be provided with"
+   ]
+  },
+  {
+   "id": "FAQ27",
+   "group": "FAQ27",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMAY_G",
+   "question": "What assistance in convergence with MGNREGA is provided under PMAY-G?",
+   "official_answer": "In convergence with MGNREGA, the beneficiaries get employment for 95 days. The beneficiaries are paid ₹ 90.95 per day for unskilled labor.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmay-g",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final"
+   ],
+   "primary_key_phrases": [
+    "convergence with mgnrega"
+   ]
+  },
+  {
+   "id": "FAQ28",
+   "group": "FAQ28",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMAY_G",
+   "question": "What assistance in convergence with SBM-G is provided under PMAY-G?",
+   "official_answer": "In convergence with SBM-G, the beneficiaries get assistance for the construction of toilets of up to ₹ 12,000.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmay-g",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final"
+   ],
+   "primary_key_phrases": [
+    "convergence with sbm-g"
+   ]
+  },
+  {
+   "id": "FAQ29",
+   "group": "FAQ29",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMAY_G",
+   "question": "How are the beneficiaries for PMAY-G identified?",
+   "official_answer": "The beneficiaries are identified using parameters from the Socio-Economic and Caste Census (SECC) and verified by the Gram Sabhas.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmay-g",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final"
+   ],
+   "primary_key_phrases": [
+    "verified by the gram sabhas"
+   ]
+  },
+  {
+   "id": "FAQ31",
+   "group": "FAQ31",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMAY_G",
+   "question": "What is the amount and the purpose of loan provided under PMAY-G?",
+   "official_answer": "A loan up to ₹ 70,000/- is provided at 3% lower interest rates) to the beneficiary to build a permanent dwelling.",
+   "source_url": "https://www.myscheme.gov.in/schemes/pmay-g",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final"
+   ],
+   "primary_key_phrases": [
+    "70000/-"
+   ]
+  },
+  {
+   "id": "FAQ33",
+   "group": "FAQ33",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMAY_U_2_0",
+   "question": "What is the eligibility criteria for seeking benefit under the scheme?",
+   "official_answer": "Families belonging to EWS/LIG/MIG segments, living in urban areas, having no pucca house either in his / her name or in the name of any member of his / her family anywhere in the country are eligible to purchase/construct or rent a house under PMAY-U 2.0.",
+   "source_url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U"
+   ],
+   "primary_key_phrases": [
+    "in the name of any member"
+   ]
+  },
+  {
+   "id": "FAQ35",
+   "group": "FAQ35",
+   "scenario": "EN→EN",
+   "language": "en",
+   "type": "official_faq",
+   "scheme": "PMAY_U_2_0",
+   "question": "What is the definition of EWS, LIG and MIG for the purpose of the scheme?",
+   "official_answer": "EWS households are defined as households with an annual income up to ₹3 lakh. LIG households are defined as households with an annual income from ₹3 lakh up to ₹6 lakh. MIG households are defined as households with an annual income from ₹6 lakh up to ₹9 lakh.",
+   "source_url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U"
+   ],
+   "primary_key_phrases": [
+    "ews households are defined as households"
+   ]
+  }
+ ]
+}

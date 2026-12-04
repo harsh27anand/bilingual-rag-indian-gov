@@ -1,0 +1,744 @@
+{
+ "run_id": "20261204_160945",
+ "chunk_size": 256,
+ "queries": [
+  {
+   "id": "FAQ00",
+   "scheme": "PMFBY",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 3,
+     "bm25": 0,
+     "hybrid": 6,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 2
+    },
+    "granite": {
+     "dense": 10,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 7,
+     "hybrid20+rerank": 6
+    },
+    "jina_v3": {
+     "dense": 1,
+     "bm25": 0,
+     "hybrid": 2,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 3
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "qwen3_8b": {
+     "dense": 1,
+     "bm25": 0,
+     "hybrid": 1,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 3
+    }
+   }
+  },
+  {
+   "id": "FAQ01",
+   "scheme": "PMFBY",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 5,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 8,
+     "hybrid20+rerank": 7
+    },
+    "granite": {
+     "dense": 3,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 5,
+     "hybrid20+rerank": 5
+    },
+    "jina_v3": {
+     "dense": 8,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 5,
+     "hybrid20+rerank": 5
+    },
+    "vyakyarth": {
+     "dense": 2,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 7,
+     "hybrid20+rerank": 7
+    },
+    "qwen3_8b": {
+     "dense": 2,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 3
+    }
+   }
+  },
+  {
+   "id": "FAQ07",
+   "scheme": "KCC",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 0,
+     "bm25": 2,
+     "hybrid": 5,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 2,
+     "hybrid": 4,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "jina_v3": {
+     "dense": 0,
+     "bm25": 2,
+     "hybrid": 5,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 2,
+     "hybrid": 4,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "qwen3_8b": {
+     "dense": 0,
+     "bm25": 2,
+     "hybrid": 4,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    }
+   }
+  },
+  {
+   "id": "FAQ08",
+   "scheme": "KCC",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 10,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 2
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 4,
+     "hybrid20+rerank": 2
+    },
+    "jina_v3": {
+     "dense": 9,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "vyakyarth": {
+     "dense": 1,
+     "bm25": 0,
+     "hybrid": 2,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 3
+    },
+    "qwen3_8b": {
+     "dense": 4,
+     "bm25": 0,
+     "hybrid": 8,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 3
+    }
+   }
+  },
+  {
+   "id": "FAQ09",
+   "scheme": "KCC",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "jina_v3": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "qwen3_8b": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    }
+   }
+  },
+  {
+   "id": "FAQ15",
+   "scheme": "MGNREGA",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "jina_v3": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 8
+    },
+    "qwen3_8b": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    }
+   }
+  },
+  {
+   "id": "FAQ20",
+   "scheme": "PM_VISHWAKARMA",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 3,
+     "bm25": 3,
+     "hybrid": 2,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "granite": {
+     "dense": 4,
+     "bm25": 3,
+     "hybrid": 2,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "jina_v3": {
+     "dense": 1,
+     "bm25": 3,
+     "hybrid": 2,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "vyakyarth": {
+     "dense": 1,
+     "bm25": 3,
+     "hybrid": 1,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "qwen3_8b": {
+     "dense": 2,
+     "bm25": 3,
+     "hybrid": 2,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    }
+   }
+  },
+  {
+   "id": "FAQ21",
+   "scheme": "PM_VISHWAKARMA",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 2,
+     "bm25": 0,
+     "hybrid": 5,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 9
+    },
+    "granite": {
+     "dense": 10,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 7,
+     "hybrid20+rerank": 8
+    },
+    "jina_v3": {
+     "dense": 3,
+     "bm25": 0,
+     "hybrid": 6,
+     "dense20+rerank": 10,
+     "hybrid20+rerank": 8
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "qwen3_8b": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 10,
+     "hybrid20+rerank": 0
+    }
+   }
+  },
+  {
+   "id": "FAQ22",
+   "scheme": "PM_VISHWAKARMA",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "granite": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "jina_v3": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "vyakyarth": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "qwen3_8b": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    }
+   }
+  },
+  {
+   "id": "FAQ23",
+   "scheme": "PM_VISHWAKARMA",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 1,
+     "bm25": 3,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "granite": {
+     "dense": 1,
+     "bm25": 3,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "jina_v3": {
+     "dense": 1,
+     "bm25": 3,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "vyakyarth": {
+     "dense": 1,
+     "bm25": 3,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    },
+    "qwen3_8b": {
+     "dense": 1,
+     "bm25": 3,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    }
+   }
+  },
+  {
+   "id": "FAQ24",
+   "scheme": "PM_VISHWAKARMA",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 5,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "jina_v3": {
+     "dense": 3,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 10,
+     "hybrid20+rerank": 9
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 3,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 8
+    },
+    "qwen3_8b": {
+     "dense": 3,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    }
+   }
+  },
+  {
+   "id": "FAQ25",
+   "scheme": "PMKVY",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 1
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 3,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 1
+    },
+    "jina_v3": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 1
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 1
+    },
+    "qwen3_8b": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 1,
+     "hybrid20+rerank": 1
+    }
+   }
+  },
+  {
+   "id": "FAQ27",
+   "scheme": "PMAY_G",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "granite": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "jina_v3": {
+     "dense": 2,
+     "bm25": 1,
+     "hybrid": 2,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 1,
+     "hybrid": 3,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 2
+    },
+    "qwen3_8b": {
+     "dense": 1,
+     "bm25": 1,
+     "hybrid": 1,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    }
+   }
+  },
+  {
+   "id": "FAQ28",
+   "scheme": "PMAY_G",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 0,
+     "bm25": 3,
+     "hybrid": 8,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 8
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 3,
+     "hybrid": 7,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 8
+    },
+    "jina_v3": {
+     "dense": 0,
+     "bm25": 3,
+     "hybrid": 9,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 8
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 3,
+     "hybrid": 6,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 7
+    },
+    "qwen3_8b": {
+     "dense": 0,
+     "bm25": 3,
+     "hybrid": 9,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 8
+    }
+   }
+  },
+  {
+   "id": "FAQ29",
+   "scheme": "PMAY_G",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 4,
+     "bm25": 0,
+     "hybrid": 8,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 3
+    },
+    "granite": {
+     "dense": 4,
+     "bm25": 0,
+     "hybrid": 8,
+     "dense20+rerank": 5,
+     "hybrid20+rerank": 4
+    },
+    "jina_v3": {
+     "dense": 1,
+     "bm25": 0,
+     "hybrid": 3,
+     "dense20+rerank": 4,
+     "hybrid20+rerank": 4
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "qwen3_8b": {
+     "dense": 4,
+     "bm25": 0,
+     "hybrid": 7,
+     "dense20+rerank": 3,
+     "hybrid20+rerank": 3
+    }
+   }
+  },
+  {
+   "id": "FAQ31",
+   "scheme": "PMAY_G",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 1,
+     "bm25": 4,
+     "hybrid": 3,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "granite": {
+     "dense": 3,
+     "bm25": 4,
+     "hybrid": 8,
+     "dense20+rerank": 5,
+     "hybrid20+rerank": 2
+    },
+    "jina_v3": {
+     "dense": 1,
+     "bm25": 4,
+     "hybrid": 3,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 4,
+     "hybrid": 8,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 1
+    },
+    "qwen3_8b": {
+     "dense": 3,
+     "bm25": 4,
+     "hybrid": 1,
+     "dense20+rerank": 2,
+     "hybrid20+rerank": 2
+    }
+   }
+  },
+  {
+   "id": "FAQ33",
+   "scheme": "PMAY_U_2_0",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "jina_v3": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "qwen3_8b": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    }
+   }
+  },
+  {
+   "id": "FAQ35",
+   "scheme": "PMAY_U_2_0",
+   "first_hit_rank": {
+    "bge_m3": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "granite": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 4,
+     "hybrid20+rerank": 0
+    },
+    "jina_v3": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 8,
+     "hybrid20+rerank": 7
+    },
+    "vyakyarth": {
+     "dense": 0,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 0,
+     "hybrid20+rerank": 0
+    },
+    "qwen3_8b": {
+     "dense": 6,
+     "bm25": 0,
+     "hybrid": 0,
+     "dense20+rerank": 8,
+     "hybrid20+rerank": 9
+    }
+   }
+  }
+ ]
+}

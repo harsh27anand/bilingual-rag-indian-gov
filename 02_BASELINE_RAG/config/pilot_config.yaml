@@ -1,0 +1,129 @@
+project_root: "../.."
+
+pilot_corpus:
+  sector: Agriculture
+  scheme: PM_KISAN
+  source_dir: "01_DATASET/01_RAW_PDFS/Agriculture/PM_KISAN/English"
+  documents:
+    - PM_KISAN_Revised_Operational_Guidelines_EN.pdf
+    - PMKMYOperationalGuidelines.pdf
+    - PM_KISAN_FAQ_EN.pdf
+  excluded_scanned_pdfs:
+    - "Aadhaar seeding of database of beneficiaries.pdf"
+    - "Fund transfer Guideline.pdf"
+    - "PM Kisan Refund Mechanism.pdf"
+    - "SettingupofGrievanceMechanismbyStates.pdf"
+    - "Transfer of Benefits NPCI 18 feb.pdf"
+
+paths:
+  extracted_text_dir: "01_DATASET/02_EXTRACTED_TEXT/Agriculture/PM_KISAN"
+  chunks_dir: "01_DATASET/04_CHUNKS/chunk_256"
+  pilot_chunks_filename: "pilot_all_chunks.json"
+  vector_store_root: "03_VECTOR_STORES"
+  vector_store_subdir: "chunk_256"
+  pilot_artifact_basename: "pilot_all_chunks"
+  hardware_logs_dir: "05_RESULTS/hardware_logs"
+
+chunking:
+  chunk_size_tokens: 256
+  chunk_overlap_tokens: 50
+  tokenizer: "BAAI/bge-m3"
+  note: >
+    Token boundaries are computed once using the BGE-M3 tokenizer via
+    RecursiveCharacterTextSplitter.from_huggingface_tokenizer(). The resulting
+    chunk text spans are then re-encoded by every embedding model in the
+    registry below unchanged. Do not re-chunk per model — that would confound
+    the model comparison with a chunking difference.
+
+models:
+
+  bge_m3:
+    hf_id: "BAAI/bge-m3"
+    dim: 1024
+    trust_remote_code: false
+    device: cuda
+    batch_size: 8
+    query_convention: {prefix: ""}
+    document_convention: {prefix: ""}
+    verification: >
+      CONFIRMED via HF README + maintainer reply (HF discussion
+      BAAI/bge-m3#35, user "Shitao", BAAI team): "bge-m3 doesn't need prefix
+      instruction." No prefix for queries or passages. Matches original spec.
+
+  granite:
+    hf_id: "ibm-granite/granite-embedding-278m-multilingual"
+    dim: 768
+    trust_remote_code: false
+    device: cuda
+    batch_size: 16
+    query_convention: {prefix: ""}
+    document_convention: {prefix: ""}
+    verification: >
+      PARTIALLY VERIFIED. The official ibm-granite/granite-embedding-models
+      GitHub README (README_r1.md) shows queries and passages both passed as
+      plain text to model.encode() with no prefix, for the sibling
+      granite-embedding-30m-english model — the README states this usage
+      applies across the model lineup, but the 278m-multilingual model itself
+      is not downloaded yet, so this has NOT been confirmed against its own
+      model card or by actually running it. RE-VERIFY once granite weights
+      are on disk, before trusting retrieval quality from this model.
+
+  jina_v3:
+    hf_id: "jinaai/jina-embeddings-v3"
+    dim: 1024
+    trust_remote_code: true
+    device: cuda
+    batch_size: 8
+    query_convention: {encode_kwarg: {task: "retrieval.query"}}
+    document_convention: {encode_kwarg: {task: "retrieval.passage"}}
+    verification: >
+      DEVIATION FROM ORIGINAL SPEC — confirmed via HF discussion
+      jinaai/jina-embeddings-v3#92 and the model's own usage example. Jina v3
+      does NOT use a manually-prepended text string like
+      "task: search result | query: ". Instead, SentenceTransformer.encode()
+      takes a task= kwarg (one of retrieval.query / retrieval.passage /
+      separation / classification / text-matching) which (a) selects one of
+      5 LoRA adapters and (b) applies the correct instruction prefix
+      internally. Passing prompt_name=task is equivalent for the prefix part;
+      task= alone is sufficient for both adapter + prefix in current
+      sentence-transformers. Documents use task="retrieval.passage" — this is
+      NOT "no prefix" as the original spec assumed; it is a different,
+      required task selection. pilot_common.py implements this as an
+      encode_kwarg, not a text prefix.
+
+  qwen3_8b:
+    hf_id: "Qwen/Qwen3-Embedding-8B"
+    dim: 4096
+    trust_remote_code: false
+    device: cpu
+    batch_size: 1
+    model_kwargs: {torch_dtype: bfloat16}
+    query_convention:
+      instruct_template: "Instruct: {task_description}\nQuery:{query}"
+      task_description: "Given a web search query, retrieve relevant passages that answer the query"
+    document_convention: {prefix: ""}
+    verification: >
+      CONFIRMED via the official Qwen/Qwen3-Embedding-8B HF model card usage
+      example (get_detailed_instruct helper): queries are wrapped as
+      "Instruct: {task_description}\nQuery:{query}" (no space after the
+      colon before {query} in the official example — matched exactly here).
+      Documents/passages get no instruction, plain text. Matches original
+      spec except the missing-space detail.
+
+  vyakyarth:
+    hf_id: "krutrim-ai-labs/vyakyarth"
+    dim: 768
+    trust_remote_code: false
+    device: cuda
+    batch_size: 16
+    query_convention: {prefix: ""}
+    document_convention: {prefix: ""}
+    verification: >
+      PARTIALLY VERIFIED. Model card usage example encodes sentences as plain
+      text with no prefix/instruction. dim=768 (XLM-R base backbone).
+      RE-VERIFY against the cached model card and by checking
+      model.get_sentence_embedding_dimension() once weights are loaded.
+
+faiss:
+  index_type: IndexFlatIP
+  self_test_score_tolerance: 0.001

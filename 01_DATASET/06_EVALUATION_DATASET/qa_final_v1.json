@@ -1,0 +1,2218 @@
+{
+ "dataset": "Final QA set v1: 40 parallel questions (EN/HI/Hinglish) + 15 Hindi-native questions",
+ "version": "1.0-final",
+ "counts": {
+  "intents": 55,
+  "queries": 135
+ },
+ "notes": "Hit = chunk text contains any primary_key_phrase (after norm: NFKC, lowercase, remove commas, collapse whitespace) AND chunk source doc stem is in gold_source_docs. Hindi/Hinglish versions are parallel translations of the English question.",
+ "questions": [
+  {
+   "id": "Q01_en",
+   "group": "Q01",
+   "scheme": "PM-KISAN",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "How much money does an eligible farmer family receive from PM-KISAN each year?",
+   "answer_hint": "Rs. 6,000 per year in three equal instalments",
+   "gold_source_docs": [
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt",
+    "PM_KISAN_FAQ_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "6000 per annum"
+   ]
+  },
+  {
+   "id": "Q01_hi",
+   "group": "Q01",
+   "scheme": "PM-KISAN",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम-किसान योजना में एक पात्र किसान परिवार को हर साल कितनी राशि मिलती है?",
+   "answer_hint": "Rs. 6,000 per year in three equal instalments",
+   "gold_source_docs": [
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt",
+    "PM_KISAN_FAQ_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "6000 per annum"
+   ]
+  },
+  {
+   "id": "Q01_hg",
+   "group": "Q01",
+   "scheme": "PM-KISAN",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM-KISAN scheme mein ek eligible farmer family ko saal mein kitne paise milte hain?",
+   "answer_hint": "Rs. 6,000 per year in three equal instalments",
+   "gold_source_docs": [
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt",
+    "PM_KISAN_FAQ_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "6000 per annum"
+   ]
+  },
+  {
+   "id": "Q02_en",
+   "group": "Q02",
+   "scheme": "PM-KISAN",
+   "language": "en",
+   "type": "reasoning",
+   "scenario": "EN→EN",
+   "question": "Is a retired government pensioner who gets a monthly pension of Rs. 10,000 eligible for PM-KISAN?",
+   "answer_hint": "No; pensioners with monthly pension of Rs. 10,000 or more are excluded",
+   "gold_source_docs": [
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt",
+    "PM_KISAN_FAQ_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "monthly pension is rs.10000"
+   ]
+  },
+  {
+   "id": "Q02_hi",
+   "group": "Q02",
+   "scheme": "PM-KISAN",
+   "language": "hi",
+   "type": "reasoning",
+   "scenario": "HI→EN",
+   "question": "क्या हर महीने 10,000 रुपये पेंशन पाने वाला सेवानिवृत्त व्यक्ति पीएम-किसान का लाभ ले सकता है?",
+   "answer_hint": "No; pensioners with monthly pension of Rs. 10,000 or more are excluded",
+   "gold_source_docs": [
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt",
+    "PM_KISAN_FAQ_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "monthly pension is rs.10000"
+   ]
+  },
+  {
+   "id": "Q02_hg",
+   "group": "Q02",
+   "scheme": "PM-KISAN",
+   "language": "hinglish",
+   "type": "reasoning",
+   "scenario": "HG→EN",
+   "question": "Kya har mahine Rs. 10,000 pension paane wala retired vyakti PM-KISAN ka labh le sakta hai?",
+   "answer_hint": "No; pensioners with monthly pension of Rs. 10,000 or more are excluded",
+   "gold_source_docs": [
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt",
+    "PM_KISAN_FAQ_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "monthly pension is rs.10000"
+   ]
+  },
+  {
+   "id": "Q03_en",
+   "group": "Q03",
+   "scheme": "PM-KISAN",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is the cut-off date for determining beneficiary eligibility under PM-KISAN?",
+   "answer_hint": "01.02.2019",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "01.02.2019"
+   ]
+  },
+  {
+   "id": "Q03_hi",
+   "group": "Q03",
+   "scheme": "PM-KISAN",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम-किसान में लाभार्थियों की पात्रता तय करने की कट-ऑफ तारीख क्या है?",
+   "answer_hint": "01.02.2019",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "01.02.2019"
+   ]
+  },
+  {
+   "id": "Q03_hg",
+   "group": "Q03",
+   "scheme": "PM-KISAN",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM-KISAN mein beneficiaries ki eligibility tay karne ki cut-off date kya hai?",
+   "answer_hint": "01.02.2019",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "01.02.2019"
+   ]
+  },
+  {
+   "id": "Q04_en",
+   "group": "Q04",
+   "scheme": "PM-KISAN",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What happens if a beneficiary gives an incorrect declaration under PM-KISAN?",
+   "answer_hint": "Liable for recovery of the transferred benefit and penal action",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "liable for recovery"
+   ]
+  },
+  {
+   "id": "Q04_hi",
+   "group": "Q04",
+   "scheme": "PM-KISAN",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "अगर कोई लाभार्थी पीएम-किसान में गलत घोषणा दे दे तो क्या होता है?",
+   "answer_hint": "Liable for recovery of the transferred benefit and penal action",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "liable for recovery"
+   ]
+  },
+  {
+   "id": "Q04_hg",
+   "group": "Q04",
+   "scheme": "PM-KISAN",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Agar koi beneficiary PM-KISAN mein galat declaration de de to kya hota hai?",
+   "answer_hint": "Liable for recovery of the transferred benefit and penal action",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "liable for recovery"
+   ]
+  },
+  {
+   "id": "Q05_en",
+   "group": "Q05",
+   "scheme": "PM-KISAN",
+   "language": "en",
+   "type": "reasoning",
+   "scenario": "EN→EN",
+   "question": "Can a serving Multi Tasking Staff or Class IV employee of the government get PM-KISAN benefits?",
+   "answer_hint": "Yes, if the family is otherwise eligible and not covered by other exclusions",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "group d employee is eligible"
+   ]
+  },
+  {
+   "id": "Q05_hi",
+   "group": "Q05",
+   "scheme": "PM-KISAN",
+   "language": "hi",
+   "type": "reasoning",
+   "scenario": "HI→EN",
+   "question": "क्या सरकार का कार्यरत मल्टी टास्किंग स्टाफ या चतुर्थ श्रेणी कर्मचारी पीएम-किसान का लाभ पा सकता है?",
+   "answer_hint": "Yes, if the family is otherwise eligible and not covered by other exclusions",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "group d employee is eligible"
+   ]
+  },
+  {
+   "id": "Q05_hg",
+   "group": "Q05",
+   "scheme": "PM-KISAN",
+   "language": "hinglish",
+   "type": "reasoning",
+   "scenario": "HG→EN",
+   "question": "Kya sarkar ka serving Multi Tasking Staff ya Class IV employee PM-KISAN ka benefit pa sakta hai?",
+   "answer_hint": "Yes, if the family is otherwise eligible and not covered by other exclusions",
+   "gold_source_docs": [
+    "PM_KISAN_FAQ_EN.txt",
+    "PM_KISAN_Revised_Operational_Guidelines_EN.txt"
+   ],
+   "primary_key_phrases": [
+    "group d employee is eligible"
+   ]
+  },
+  {
+   "id": "Q06_en",
+   "group": "Q06",
+   "scheme": "PMFBY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "For how long after harvesting is post-harvest loss cover available under PMFBY?",
+   "answer_hint": "Up to a maximum of two weeks from harvesting",
+   "gold_source_docs": [
+    "pmfby.txt",
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "maximum period of two weeks from harvesting",
+    "अधिकतम 2 सप्ताह की अवधि"
+   ]
+  },
+  {
+   "id": "Q06_hi",
+   "group": "Q06",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएफबीवाई में फसल कटाई के बाद होने वाले नुकसान का कवर कटाई के कितने समय तक मिलता है?",
+   "answer_hint": "Up to a maximum of two weeks from harvesting",
+   "gold_source_docs": [
+    "pmfby.txt",
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "maximum period of two weeks from harvesting",
+    "अधिकतम 2 सप्ताह की अवधि"
+   ]
+  },
+  {
+   "id": "Q06_hg",
+   "group": "Q06",
+   "scheme": "PMFBY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMFBY mein harvest ke baad hone wale nuksan ka cover kitne time tak milta hai?",
+   "answer_hint": "Up to a maximum of two weeks from harvesting",
+   "gold_source_docs": [
+    "pmfby.txt",
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "maximum period of two weeks from harvesting",
+    "अधिकतम 2 सप्ताह की अवधि"
+   ]
+  },
+  {
+   "id": "Q07_en",
+   "group": "Q07",
+   "scheme": "PMFBY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "When is indemnity payable for crop loss caused by attacks of notified wild animals under PMFBY?",
+   "answer_hint": "When affected area exceeds 25% of the insured land parcel and revival chances are under 25%",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "more than 25% of the individual insured land parcel"
+   ]
+  },
+  {
+   "id": "Q07_hi",
+   "group": "Q07",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएफबीवाई में अधिसूचित जंगली जानवरों के हमले से फसल नुकसान का क्षतिपूर्ति कब देय होता है?",
+   "answer_hint": "When affected area exceeds 25% of the insured land parcel and revival chances are under 25%",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "more than 25% of the individual insured land parcel"
+   ]
+  },
+  {
+   "id": "Q07_hg",
+   "group": "Q07",
+   "scheme": "PMFBY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMFBY mein notified jungli janwaron ke hamle se fasal nuksan ka indemnity kab milta hai?",
+   "answer_hint": "When affected area exceeds 25% of the insured land parcel and revival chances are under 25%",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "more than 25% of the individual insured land parcel"
+   ]
+  },
+  {
+   "id": "Q08_en",
+   "group": "Q08",
+   "scheme": "PMFBY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "Mid-season adversity cover under PMFBY applies when the expected yield is likely to fall below what share of the normal yield?",
+   "answer_hint": "Less than 50% of normal yield",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "less than 50% of the normal yield"
+   ]
+  },
+  {
+   "id": "Q08_hi",
+   "group": "Q08",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएफबीवाई में मध्य-मौसम प्रतिकूलता कवर तब लागू होता है जब अपेक्षित उपज सामान्य उपज के कितने हिस्से से कम होने की संभावना हो?",
+   "answer_hint": "Less than 50% of normal yield",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "less than 50% of the normal yield"
+   ]
+  },
+  {
+   "id": "Q08_hg",
+   "group": "Q08",
+   "scheme": "PMFBY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMFBY mein mid-season adversity cover tab lagta hai jab expected yield normal yield ke kitne hisse se kam hone ki sambhavna ho?",
+   "answer_hint": "Less than 50% of normal yield",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "less than 50% of the normal yield"
+   ]
+  },
+  {
+   "id": "Q09_en",
+   "group": "Q09",
+   "scheme": "PMFBY",
+   "language": "en",
+   "type": "reasoning",
+   "scenario": "EN→EN",
+   "question": "How is the Threshold Yield of a notified crop calculated under PMFBY?",
+   "answer_hint": "Average Yield multiplied by the Indemnity level",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "equal to the average yield multiplied by the indemnity level"
+   ]
+  },
+  {
+   "id": "Q09_hi",
+   "group": "Q09",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "reasoning",
+   "scenario": "HI→EN",
+   "question": "पीएमएफबीवाई में अधिसूचित फसल की थ्रेशहोल्ड यील्ड की गणना कैसे की जाती है?",
+   "answer_hint": "Average Yield multiplied by the Indemnity level",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "equal to the average yield multiplied by the indemnity level"
+   ]
+  },
+  {
+   "id": "Q09_hg",
+   "group": "Q09",
+   "scheme": "PMFBY",
+   "language": "hinglish",
+   "type": "reasoning",
+   "scenario": "HG→EN",
+   "question": "PMFBY mein notified crop ki Threshold Yield kaise calculate hoti hai?",
+   "answer_hint": "Average Yield multiplied by the Indemnity level",
+   "gold_source_docs": [
+    "pmfby.txt"
+   ],
+   "primary_key_phrases": [
+    "equal to the average yield multiplied by the indemnity level"
+   ]
+  },
+  {
+   "id": "Q10_en",
+   "group": "Q10",
+   "scheme": "KCC",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "Are tenant farmers and share croppers eligible for a Kisan Credit Card under the revised KCC scheme?",
+   "answer_hint": "Yes: tenant farmers, oral lessees and share croppers are eligible",
+   "gold_source_docs": [
+    "KCC englsih 2.txt",
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "tenant farmers oral lessees & share croppers",
+    "मौखिक"
+   ]
+  },
+  {
+   "id": "Q10_hi",
+   "group": "Q10",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "क्या संशोधित केसीसी योजना में किरायेदार किसान और बटाईदार किसान क्रेडिट कार्ड के पात्र हैं?",
+   "answer_hint": "Yes: tenant farmers, oral lessees and share croppers are eligible",
+   "gold_source_docs": [
+    "KCC englsih 2.txt",
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "tenant farmers oral lessees & share croppers",
+    "मौखिक"
+   ]
+  },
+  {
+   "id": "Q10_hg",
+   "group": "Q10",
+   "scheme": "KCC",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Kya revised KCC scheme mein tenant farmers aur share croppers Kisan Credit Card ke eligible hain?",
+   "answer_hint": "Yes: tenant farmers, oral lessees and share croppers are eligible",
+   "gold_source_docs": [
+    "KCC englsih 2.txt",
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "tenant farmers oral lessees & share croppers",
+    "मौखिक"
+   ]
+  },
+  {
+   "id": "Q11_en",
+   "group": "Q11",
+   "scheme": "KCC",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "Where there is a tie-up for recovery, up to what card limit may banks sanction Kisan Credit Card loans without insisting on collateral security?",
+   "answer_hint": "Rs. 3.00 lakh (with tie-up for recovery)",
+   "gold_source_docs": [
+    "KCC englsih 2.txt"
+   ],
+   "primary_key_phrases": [
+    "card limit of rs.3.00 lakh without insisting on collateral security"
+   ]
+  },
+  {
+   "id": "Q11_hi",
+   "group": "Q11",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "जहाँ वसूली के लिए टाई-अप हो, वहाँ बैंक कितनी कार्ड सीमा तक बिना संपार्श्विक (कोलैटरल) सुरक्षा मांगे किसान क्रेडिट कार्ड ऋण दे सकते हैं?",
+   "answer_hint": "Rs. 3.00 lakh (with tie-up for recovery)",
+   "gold_source_docs": [
+    "KCC englsih 2.txt"
+   ],
+   "primary_key_phrases": [
+    "card limit of rs.3.00 lakh without insisting on collateral security"
+   ]
+  },
+  {
+   "id": "Q11_hg",
+   "group": "Q11",
+   "scheme": "KCC",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Jahan recovery ke liye tie-up ho, wahan bank kitni card limit tak bina collateral security maange Kisan Credit Card loan de sakte hain?",
+   "answer_hint": "Rs. 3.00 lakh (with tie-up for recovery)",
+   "gold_source_docs": [
+    "KCC englsih 2.txt"
+   ],
+   "primary_key_phrases": [
+    "card limit of rs.3.00 lakh without insisting on collateral security"
+   ]
+  },
+  {
+   "id": "Q12_en",
+   "group": "Q12",
+   "scheme": "KCC",
+   "language": "en",
+   "type": "reasoning",
+   "scenario": "EN→EN",
+   "question": "How is the Maximum Permissible Limit (MPL) of a Kisan Credit Card determined?",
+   "answer_hint": "Short-term limit for the 5th year plus estimated long-term loan requirement",
+   "gold_source_docs": [
+    "KCC englsih 2.txt"
+   ],
+   "primary_key_phrases": [
+    "maximum permissible limit (mpl)"
+   ]
+  },
+  {
+   "id": "Q12_hi",
+   "group": "Q12",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "reasoning",
+   "scenario": "HI→EN",
+   "question": "किसान क्रेडिट कार्ड की अधिकतम अनुमेय सीमा (एमपीएल) कैसे तय होती है?",
+   "answer_hint": "Short-term limit for the 5th year plus estimated long-term loan requirement",
+   "gold_source_docs": [
+    "KCC englsih 2.txt"
+   ],
+   "primary_key_phrases": [
+    "maximum permissible limit (mpl)"
+   ]
+  },
+  {
+   "id": "Q12_hg",
+   "group": "Q12",
+   "scheme": "KCC",
+   "language": "hinglish",
+   "type": "reasoning",
+   "scenario": "HG→EN",
+   "question": "Kisan Credit Card ki Maximum Permissible Limit (MPL) kaise decide hoti hai?",
+   "answer_hint": "Short-term limit for the 5th year plus estimated long-term loan requirement",
+   "gold_source_docs": [
+    "KCC englsih 2.txt"
+   ],
+   "primary_key_phrases": [
+    "maximum permissible limit (mpl)"
+   ]
+  },
+  {
+   "id": "Q13_en",
+   "group": "Q13",
+   "scheme": "AB-PMJAY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is the annual health cover per family under AB PM-JAY?",
+   "answer_hint": "Rs. 5 lakh per family per year",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "5 lakhs per family per year"
+   ]
+  },
+  {
+   "id": "Q13_hi",
+   "group": "Q13",
+   "scheme": "AB-PMJAY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "आयुष्मान भारत पीएम-जेएवाई में प्रति परिवार प्रति वर्ष कितना स्वास्थ्य कवर मिलता है?",
+   "answer_hint": "Rs. 5 lakh per family per year",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "5 lakhs per family per year"
+   ]
+  },
+  {
+   "id": "Q13_hg",
+   "group": "Q13",
+   "scheme": "AB-PMJAY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Ayushman Bharat PM-JAY mein har family ko saal mein kitna health cover milta hai?",
+   "answer_hint": "Rs. 5 lakh per family per year",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "5 lakhs per family per year"
+   ]
+  },
+  {
+   "id": "Q14_en",
+   "group": "Q14",
+   "scheme": "AB-PMJAY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "About how many families does AB PM-JAY aim to cover?",
+   "answer_hint": "About 10.74 crore families",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "10.74 crore families"
+   ]
+  },
+  {
+   "id": "Q14_hi",
+   "group": "Q14",
+   "scheme": "AB-PMJAY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "आयुष्मान भारत पीएम-जेएवाई का लक्ष्य लगभग कितने परिवारों को कवर करना है?",
+   "answer_hint": "About 10.74 crore families",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "10.74 crore families"
+   ]
+  },
+  {
+   "id": "Q14_hg",
+   "group": "Q14",
+   "scheme": "AB-PMJAY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "AB PM-JAY ka target lagbhag kitni families ko cover karna hai?",
+   "answer_hint": "About 10.74 crore families",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "10.74 crore families"
+   ]
+  },
+  {
+   "id": "Q15_en",
+   "group": "Q15",
+   "scheme": "AB-PMJAY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is Green Channel Payment under AB PM-JAY?",
+   "answer_hint": "Swift release of 50% of the claim amount for hospitals with sound credentials",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "swift release of 50% of the claim amount"
+   ]
+  },
+  {
+   "id": "Q15_hi",
+   "group": "Q15",
+   "scheme": "AB-PMJAY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "आयुष्मान भारत पीएम-जेएवाई में ग्रीन चैनल पेमेंट क्या है?",
+   "answer_hint": "Swift release of 50% of the claim amount for hospitals with sound credentials",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "swift release of 50% of the claim amount"
+   ]
+  },
+  {
+   "id": "Q15_hg",
+   "group": "Q15",
+   "scheme": "AB-PMJAY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "AB PM-JAY mein Green Channel Payment kya hota hai?",
+   "answer_hint": "Swift release of 50% of the claim amount for hospitals with sound credentials",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "swift release of 50% of the claim amount"
+   ]
+  },
+  {
+   "id": "Q16_en",
+   "group": "Q16",
+   "scheme": "AB-PMJAY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "By how much were the rates of some health packages increased in HBP 2.2 under PM-JAY?",
+   "answer_hint": "By 20 percent to 400 per cent",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "20 percent to 400 per cent"
+   ]
+  },
+  {
+   "id": "Q16_hi",
+   "group": "Q16",
+   "scheme": "AB-PMJAY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम-जेएवाई के एचबीपी 2.2 में कुछ स्वास्थ्य पैकेजों की दरें कितनी बढ़ाई गईं?",
+   "answer_hint": "By 20 percent to 400 per cent",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "20 percent to 400 per cent"
+   ]
+  },
+  {
+   "id": "Q16_hg",
+   "group": "Q16",
+   "scheme": "AB-PMJAY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM-JAY ke HBP 2.2 mein kuch health packages ke rates kitne badhaye gaye?",
+   "answer_hint": "By 20 percent to 400 per cent",
+   "gold_source_docs": [
+    "Operation-Manual-for-AB-PM-JAY-April-2022.txt"
+   ],
+   "primary_key_phrases": [
+    "20 percent to 400 per cent"
+   ]
+  },
+  {
+   "id": "Q17_en",
+   "group": "Q17",
+   "scheme": "PMMVY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "How much is the second instalment of PMMVY and when can it be claimed?",
+   "answer_hint": "Rs. 2,000 after 6 months of pregnancy with at least one ANC",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "2000/- after 6 months of pregnancy",
+    "दूसरी किश्त का दावा करने के लिए"
+   ]
+  },
+  {
+   "id": "Q17_hi",
+   "group": "Q17",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएमवीवाई की दूसरी किस्त कितनी है और कब क्लेम की जा सकती है?",
+   "answer_hint": "Rs. 2,000 after 6 months of pregnancy with at least one ANC",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "2000/- after 6 months of pregnancy",
+    "दूसरी किश्त का दावा करने के लिए"
+   ]
+  },
+  {
+   "id": "Q17_hg",
+   "group": "Q17",
+   "scheme": "PMMVY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMMVY ki doosri instalment kitni hai aur kab claim kar sakte hain?",
+   "answer_hint": "Rs. 2,000 after 6 months of pregnancy with at least one ANC",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "2000/- after 6 months of pregnancy",
+    "दूसरी किश्त का दावा करने के लिए"
+   ]
+  },
+  {
+   "id": "Q18_en",
+   "group": "Q18",
+   "scheme": "PMMVY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "Within how many months of pregnancy must a woman register to claim the first PMMVY instalment?",
+   "answer_hint": "Within 5 months (150 days) from LMP",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "within a time frame of 5 months",
+    "150 दिनों के भीतर"
+   ]
+  },
+  {
+   "id": "Q18_hi",
+   "group": "Q18",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएमवीवाई की पहली किस्त के लिए महिला को गर्भावस्था के कितने महीने के भीतर पंजीकरण कराना होता है?",
+   "answer_hint": "Within 5 months (150 days) from LMP",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "within a time frame of 5 months",
+    "150 दिनों के भीतर"
+   ]
+  },
+  {
+   "id": "Q18_hg",
+   "group": "Q18",
+   "scheme": "PMMVY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMMVY ki pehli instalment ke liye mahila ko pregnancy ke kitne mahine ke andar registration karana hota hai?",
+   "answer_hint": "Within 5 months (150 days) from LMP",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "within a time frame of 5 months",
+    "150 दिनों के भीतर"
+   ]
+  },
+  {
+   "id": "Q19_en",
+   "group": "Q19",
+   "scheme": "PMMVY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "After how many days of pregnancy is no maternity claim admitted under PMMVY?",
+   "answer_hint": "730 days",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "no maternity claim under the scheme shall be admitted after 730 days of pregnancy",
+    "730 दिन के बाद"
+   ]
+  },
+  {
+   "id": "Q19_hi",
+   "group": "Q19",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएमवीवाई में गर्भावस्था के कितने दिन बाद मातृत्व लाभ का कोई दावा स्वीकार नहीं होता?",
+   "answer_hint": "730 days",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "no maternity claim under the scheme shall be admitted after 730 days of pregnancy",
+    "730 दिन के बाद"
+   ]
+  },
+  {
+   "id": "Q19_hg",
+   "group": "Q19",
+   "scheme": "PMMVY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMMVY mein pregnancy ke kitne din baad maternity claim accept nahi hota?",
+   "answer_hint": "730 days",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt",
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "no maternity claim under the scheme shall be admitted after 730 days of pregnancy",
+    "730 दिन के बाद"
+   ]
+  },
+  {
+   "id": "Q20_en",
+   "group": "Q20",
+   "scheme": "PMMVY",
+   "language": "en",
+   "type": "reasoning",
+   "scenario": "EN→EN",
+   "question": "If the infant dies before the age of six months, does the mother still receive the third PMMVY instalment?",
+   "answer_hint": "Yes, if conditions for the third instalment are fulfilled",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt"
+   ],
+   "primary_key_phrases": [
+    "infant does not survive beyond 6 months of age"
+   ]
+  },
+  {
+   "id": "Q20_hi",
+   "group": "Q20",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "reasoning",
+   "scenario": "HI→EN",
+   "question": "अगर शिशु छह महीने की उम्र से पहले ही गुज़र जाए तो क्या माँ को पीएमएमवीवाई की तीसरी किस्त मिलेगी?",
+   "answer_hint": "Yes, if conditions for the third instalment are fulfilled",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt"
+   ],
+   "primary_key_phrases": [
+    "infant does not survive beyond 6 months of age"
+   ]
+  },
+  {
+   "id": "Q20_hg",
+   "group": "Q20",
+   "scheme": "PMMVY",
+   "language": "hinglish",
+   "type": "reasoning",
+   "scenario": "HG→EN",
+   "question": "Agar infant 6 mahine ki age se pehle guzar jaye to kya maa ko PMMVY ki teesri instalment milegi?",
+   "answer_hint": "Yes, if conditions for the third instalment are fulfilled",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt"
+   ],
+   "primary_key_phrases": [
+    "infant does not survive beyond 6 months of age"
+   ]
+  },
+  {
+   "id": "Q21_en",
+   "group": "Q21",
+   "scheme": "PMMVY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "In what ratio do the Centre and States share PMMVY costs for the Himalayan States?",
+   "answer_hint": "90:10",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt"
+   ],
+   "primary_key_phrases": [
+    "himalayan states 90:10"
+   ]
+  },
+  {
+   "id": "Q21_hi",
+   "group": "Q21",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "हिमालयी राज्यों में पीएमएमवीवाई की लागत केंद्र और राज्यों के बीच किस अनुपात में बंटती है?",
+   "answer_hint": "90:10",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt"
+   ],
+   "primary_key_phrases": [
+    "himalayan states 90:10"
+   ]
+  },
+  {
+   "id": "Q21_hg",
+   "group": "Q21",
+   "scheme": "PMMVY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Himalayan states mein PMMVY ka cost Centre aur States ke beech kis ratio mein share hota hai?",
+   "answer_hint": "90:10",
+   "gold_source_docs": [
+    "PMMVY Scheme Implemetation Guidelines.txt"
+   ],
+   "primary_key_phrases": [
+    "himalayan states 90:10"
+   ]
+  },
+  {
+   "id": "Q22_en",
+   "group": "Q22",
+   "scheme": "MGNREGA",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "How many days before the social audit Gram Sabha must the Social Audit Unit be given the required records?",
+   "answer_hint": "At least 15 days before",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "at least 15 days before the date of social audit gram sabha meeting"
+   ]
+  },
+  {
+   "id": "Q22_hi",
+   "group": "Q22",
+   "scheme": "MGNREGA",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "सामाजिक अंकेक्षण ग्राम सभा से कितने दिन पहले सोशल ऑडिट यूनिट को ज़रूरी रिकॉर्ड उपलब्ध कराने होते हैं?",
+   "answer_hint": "At least 15 days before",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "at least 15 days before the date of social audit gram sabha meeting"
+   ]
+  },
+  {
+   "id": "Q22_hg",
+   "group": "Q22",
+   "scheme": "MGNREGA",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Social audit Gram Sabha se kitne din pehle Social Audit Unit ko zaroori records dene hote hain?",
+   "answer_hint": "At least 15 days before",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "at least 15 days before the date of social audit gram sabha meeting"
+   ]
+  },
+  {
+   "id": "Q23_en",
+   "group": "Q23",
+   "scheme": "MGNREGA",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "Within how many days must a complaint be disposed of, failing which the Programme Officer is considered to have contravened the Act?",
+   "answer_hint": "7 days",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "failure to dispose of a complaint in 7 days"
+   ]
+  },
+  {
+   "id": "Q23_hi",
+   "group": "Q23",
+   "scheme": "MGNREGA",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "शिकायत का निपटान कितने दिनों में होना चाहिए, नहीं तो कार्यक्रम अधिकारी को अधिनियम का उल्लंघन करने वाला माना जाता है?",
+   "answer_hint": "7 days",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "failure to dispose of a complaint in 7 days"
+   ]
+  },
+  {
+   "id": "Q23_hg",
+   "group": "Q23",
+   "scheme": "MGNREGA",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Complaint kitne din mein dispose honi chahiye, warna Programme Officer ko Act ka contravention maana jata hai?",
+   "answer_hint": "7 days",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "failure to dispose of a complaint in 7 days"
+   ]
+  },
+  {
+   "id": "Q24_en",
+   "group": "Q24",
+   "scheme": "MGNREGA",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "For how long is the Vigilance and Monitoring Committee appointed by the Gram Sabha?",
+   "answer_hint": "6 months, not exceeding one year",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "for a period of 6 months but not exceeding one year"
+   ]
+  },
+  {
+   "id": "Q24_hi",
+   "group": "Q24",
+   "scheme": "MGNREGA",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "ग्राम सभा द्वारा नियुक्त सतर्कता और निगरानी समिति कितनी अवधि के लिए होती है?",
+   "answer_hint": "6 months, not exceeding one year",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "for a period of 6 months but not exceeding one year"
+   ]
+  },
+  {
+   "id": "Q24_hg",
+   "group": "Q24",
+   "scheme": "MGNREGA",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Gram Sabha dwara appoint ki gayi Vigilance and Monitoring Committee kitne time ke liye hoti hai?",
+   "answer_hint": "6 months, not exceeding one year",
+   "gold_source_docs": [
+    "Op_gui_4thE_eng_2013.txt"
+   ],
+   "primary_key_phrases": [
+    "for a period of 6 months but not exceeding one year"
+   ]
+  },
+  {
+   "id": "Q25_en",
+   "group": "Q25",
+   "scheme": "PM Vishwakarma",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is the initial outlay of the PM Vishwakarma scheme?",
+   "answer_hint": "Rs. 13,000 crore",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "outlay of rs 13000 crore"
+   ]
+  },
+  {
+   "id": "Q25_hi",
+   "group": "Q25",
+   "scheme": "PM Vishwakarma",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम विश्वकर्मा योजना का प्रारंभिक परिव्यय कितना है?",
+   "answer_hint": "Rs. 13,000 crore",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "outlay of rs 13000 crore"
+   ]
+  },
+  {
+   "id": "Q25_hg",
+   "group": "Q25",
+   "scheme": "PM Vishwakarma",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM Vishwakarma scheme ka initial outlay kitna hai?",
+   "answer_hint": "Rs. 13,000 crore",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "outlay of rs 13000 crore"
+   ]
+  },
+  {
+   "id": "Q26_en",
+   "group": "Q26",
+   "scheme": "PM Vishwakarma",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "How long is the basic skill training under PM Vishwakarma?",
+   "answer_hint": "40 hours over 5-7 days",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "basic training will be of 40 hours"
+   ]
+  },
+  {
+   "id": "Q26_hi",
+   "group": "Q26",
+   "scheme": "PM Vishwakarma",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम विश्वकर्मा में बेसिक स्किल ट्रेनिंग कितने घंटे की होती है?",
+   "answer_hint": "40 hours over 5-7 days",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "basic training will be of 40 hours"
+   ]
+  },
+  {
+   "id": "Q26_hg",
+   "group": "Q26",
+   "scheme": "PM Vishwakarma",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM Vishwakarma mein basic skill training kitne ghante ki hoti hai?",
+   "answer_hint": "40 hours over 5-7 days",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "basic training will be of 40 hours"
+   ]
+  },
+  {
+   "id": "Q27_en",
+   "group": "Q27",
+   "scheme": "PM Vishwakarma",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What interest subvention does the Government of India provide on PM Vishwakarma loans?",
+   "answer_hint": "Up to 8%",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "interest subvention by the government of india will be to an extent of 8%"
+   ]
+  },
+  {
+   "id": "Q27_hi",
+   "group": "Q27",
+   "scheme": "PM Vishwakarma",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम विश्वकर्मा के ऋण पर भारत सरकार कितनी ब्याज सब्सिडी देती है?",
+   "answer_hint": "Up to 8%",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "interest subvention by the government of india will be to an extent of 8%"
+   ]
+  },
+  {
+   "id": "Q27_hg",
+   "group": "Q27",
+   "scheme": "PM Vishwakarma",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM Vishwakarma ke loan par Government of India kitni interest subvention deti hai?",
+   "answer_hint": "Up to 8%",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "interest subvention by the government of india will be to an extent of 8%"
+   ]
+  },
+  {
+   "id": "Q28_en",
+   "group": "Q28",
+   "scheme": "PM Vishwakarma",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is the minimum age of a PM Vishwakarma beneficiary on the date of registration?",
+   "answer_hint": "18 years",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "minimum age of the beneficiary should be 18 years"
+   ]
+  },
+  {
+   "id": "Q28_hi",
+   "group": "Q28",
+   "scheme": "PM Vishwakarma",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पंजीकरण की तारीख पर पीएम विश्वकर्मा लाभार्थी की न्यूनतम आयु कितनी होनी चाहिए?",
+   "answer_hint": "18 years",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "minimum age of the beneficiary should be 18 years"
+   ]
+  },
+  {
+   "id": "Q28_hg",
+   "group": "Q28",
+   "scheme": "PM Vishwakarma",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "Registration ki date par PM Vishwakarma beneficiary ki minimum age kitni honi chahiye?",
+   "answer_hint": "18 years",
+   "gold_source_docs": [
+    "PM Vishwakarma-Guidelines-final (2)_compressed.txt"
+   ],
+   "primary_key_phrases": [
+    "minimum age of the beneficiary should be 18 years"
+   ]
+  },
+  {
+   "id": "Q29_en",
+   "group": "Q29",
+   "scheme": "PMKVY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "Which age group does PMKVY 4.0 target?",
+   "answer_hint": "15-45 years",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "age group of 15-45 years"
+   ]
+  },
+  {
+   "id": "Q29_hi",
+   "group": "Q29",
+   "scheme": "PMKVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमकेवीवाई 4.0 किस आयु वर्ग को लक्षित करती है?",
+   "answer_hint": "15-45 years",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "age group of 15-45 years"
+   ]
+  },
+  {
+   "id": "Q29_hg",
+   "group": "Q29",
+   "scheme": "PMKVY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMKVY 4.0 kis age group ko target karti hai?",
+   "answer_hint": "15-45 years",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "age group of 15-45 years"
+   ]
+  },
+  {
+   "id": "Q30_en",
+   "group": "Q30",
+   "scheme": "PMKVY",
+   "language": "en",
+   "type": "reasoning",
+   "scenario": "EN→EN",
+   "question": "In what tranches are training providers paid under PMKVY 4.0?",
+   "answer_hint": "30% on commencement, 30% after 70% attendance and 50% training, 40% on certification",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "tranche 1 30% on commencement of training"
+   ]
+  },
+  {
+   "id": "Q30_hi",
+   "group": "Q30",
+   "scheme": "PMKVY",
+   "language": "hi",
+   "type": "reasoning",
+   "scenario": "HI→EN",
+   "question": "पीएमकेवीवाई 4.0 में प्रशिक्षण प्रदाताओं को किन किश्तों में भुगतान होता है?",
+   "answer_hint": "30% on commencement, 30% after 70% attendance and 50% training, 40% on certification",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "tranche 1 30% on commencement of training"
+   ]
+  },
+  {
+   "id": "Q30_hg",
+   "group": "Q30",
+   "scheme": "PMKVY",
+   "language": "hinglish",
+   "type": "reasoning",
+   "scenario": "HG→EN",
+   "question": "PMKVY 4.0 mein training providers ko kin tranches mein payment hota hai?",
+   "answer_hint": "30% on commencement, 30% after 70% attendance and 50% training, 40% on certification",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "tranche 1 30% on commencement of training"
+   ]
+  },
+  {
+   "id": "Q31_en",
+   "group": "Q31",
+   "scheme": "PMKVY",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What minimum biometric attendance is mandatory for monitoring under PMKVY 4.0?",
+   "answer_hint": "Minimum 80% attendance",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "minimum 80% attendance"
+   ]
+  },
+  {
+   "id": "Q31_hi",
+   "group": "Q31",
+   "scheme": "PMKVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमकेवीवाई 4.0 की निगरानी में न्यूनतम कितनी बायोमेट्रिक उपस्थिति अनिवार्य है?",
+   "answer_hint": "Minimum 80% attendance",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "minimum 80% attendance"
+   ]
+  },
+  {
+   "id": "Q31_hg",
+   "group": "Q31",
+   "scheme": "PMKVY",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMKVY 4.0 mein monitoring ke liye minimum kitni biometric attendance mandatory hai?",
+   "answer_hint": "Minimum 80% attendance",
+   "gold_source_docs": [
+    "PMKVY-4.0-Guidelines_final-copy.txt"
+   ],
+   "primary_key_phrases": [
+    "minimum 80% attendance"
+   ]
+  },
+  {
+   "id": "Q32_en",
+   "group": "Q32",
+   "scheme": "PMAY-G",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "How many houses does PMAY-G aim to construct under Housing for All by 2024?",
+   "answer_hint": "2.95 crore houses",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "construction of 2.95 crore houses"
+   ]
+  },
+  {
+   "id": "Q32_hi",
+   "group": "Q32",
+   "scheme": "PMAY-G",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएवाई-जी का 2024 तक सबके लिए आवास के तहत कितने मकान बनाने का लक्ष्य है?",
+   "answer_hint": "2.95 crore houses",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "construction of 2.95 crore houses"
+   ]
+  },
+  {
+   "id": "Q32_hg",
+   "group": "Q32",
+   "scheme": "PMAY-G",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMAY-G ka 2024 tak Housing for All ke under kitne ghar banane ka target hai?",
+   "answer_hint": "2.95 crore houses",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "construction of 2.95 crore houses"
+   ]
+  },
+  {
+   "id": "Q33_en",
+   "group": "Q33",
+   "scheme": "PMAY-G",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "Up to how much loan can a PMAY-G beneficiary get from banks?",
+   "answer_hint": "Up to Rs. 70,000",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "loan of up to rs 70000"
+   ]
+  },
+  {
+   "id": "Q33_hi",
+   "group": "Q33",
+   "scheme": "PMAY-G",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएवाई-जी के लाभार्थी को बैंकों से कितने तक का ऋण मिल सकता है?",
+   "answer_hint": "Up to Rs. 70,000",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "loan of up to rs 70000"
+   ]
+  },
+  {
+   "id": "Q33_hg",
+   "group": "Q33",
+   "scheme": "PMAY-G",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMAY-G beneficiary ko banks se kitne tak ka loan mil sakta hai?",
+   "answer_hint": "Up to Rs. 70,000",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "loan of up to rs 70000"
+   ]
+  },
+  {
+   "id": "Q34_en",
+   "group": "Q34",
+   "scheme": "PMAY-G",
+   "language": "en",
+   "type": "reasoning",
+   "scenario": "EN→EN",
+   "question": "What share of the annual financial allocation is the first instalment under PMAY-G?",
+   "answer_hint": "50%",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "first instalment shall be equal to 50% of total annual financial allocation"
+   ]
+  },
+  {
+   "id": "Q34_hi",
+   "group": "Q34",
+   "scheme": "PMAY-G",
+   "language": "hi",
+   "type": "reasoning",
+   "scenario": "HI→EN",
+   "question": "पीएमएवाई-जी में पहली किस्त वार्षिक वित्तीय आवंटन का कितना हिस्सा होती है?",
+   "answer_hint": "50%",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "first instalment shall be equal to 50% of total annual financial allocation"
+   ]
+  },
+  {
+   "id": "Q34_hg",
+   "group": "Q34",
+   "scheme": "PMAY-G",
+   "language": "hinglish",
+   "type": "reasoning",
+   "scenario": "HG→EN",
+   "question": "PMAY-G mein pehli instalment annual financial allocation ka kitna hissa hoti hai?",
+   "answer_hint": "50%",
+   "gold_source_docs": [
+    "Guidelines-English_Book_Final.txt"
+   ],
+   "primary_key_phrases": [
+    "first instalment shall be equal to 50% of total annual financial allocation"
+   ]
+  },
+  {
+   "id": "Q35_en",
+   "group": "Q35",
+   "scheme": "PMAY-U 2.0",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "From what annual household income does the MIG-I category start under PMAY-U 2.0?",
+   "answer_hint": "Rs. 6,00,001 to Rs. 12,00,000",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "rs.600001"
+   ]
+  },
+  {
+   "id": "Q35_hi",
+   "group": "Q35",
+   "scheme": "PMAY-U 2.0",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएवाई-यू 2.0 में एमआईजी-I श्रेणी की वार्षिक पारिवारिक आय किस राशि से शुरू होती है?",
+   "answer_hint": "Rs. 6,00,001 to Rs. 12,00,000",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "rs.600001"
+   ]
+  },
+  {
+   "id": "Q35_hg",
+   "group": "Q35",
+   "scheme": "PMAY-U 2.0",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMAY-U 2.0 mein MIG-I category ki annual household income kis amount se shuru hoti hai?",
+   "answer_hint": "Rs. 6,00,001 to Rs. 12,00,000",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "rs.600001"
+   ]
+  },
+  {
+   "id": "Q36_en",
+   "group": "Q36",
+   "scheme": "PMAY-U 2.0",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What discount rate is used to calculate the Net Present Value of the interest subsidy under PMAY-U 2.0?",
+   "answer_hint": "9%",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "discount rate of 9%"
+   ]
+  },
+  {
+   "id": "Q36_hi",
+   "group": "Q36",
+   "scheme": "PMAY-U 2.0",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएवाई-यू 2.0 में ब्याज सब्सिडी का नेट प्रेजेंट वैल्यू निकालने के लिए कौन-सी छूट दर इस्तेमाल होती है?",
+   "answer_hint": "9%",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "discount rate of 9%"
+   ]
+  },
+  {
+   "id": "Q36_hg",
+   "group": "Q36",
+   "scheme": "PMAY-U 2.0",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMAY-U 2.0 mein interest subsidy ka Net Present Value nikalne ke liye kaunsa discount rate use hota hai?",
+   "answer_hint": "9%",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "discount rate of 9%"
+   ]
+  },
+  {
+   "id": "Q37_en",
+   "group": "Q37",
+   "scheme": "PMAY-U 2.0",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is the maximum carpet area of an EWS house under PMAY-U 2.0?",
+   "answer_hint": "30 sq.m.",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "carpet area of upto 30 sq.m"
+   ]
+  },
+  {
+   "id": "Q37_hi",
+   "group": "Q37",
+   "scheme": "PMAY-U 2.0",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएमएवाई-यू 2.0 में ईडब्ल्यूएस मकान का अधिकतम कारपेट एरिया कितना है?",
+   "answer_hint": "30 sq.m.",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "carpet area of upto 30 sq.m"
+   ]
+  },
+  {
+   "id": "Q37_hg",
+   "group": "Q37",
+   "scheme": "PMAY-U 2.0",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PMAY-U 2.0 mein EWS house ka maximum carpet area kitna hai?",
+   "answer_hint": "30 sq.m.",
+   "gold_source_docs": [
+    "Operational-Guidelines-of-PMAY-U.txt"
+   ],
+   "primary_key_phrases": [
+    "carpet area of upto 30 sq.m"
+   ]
+  },
+  {
+   "id": "Q38_en",
+   "group": "Q38",
+   "scheme": "PM SVANidhi",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is the first-tranche loan amount and its repayment period under PM SVANidhi?",
+   "answer_hint": "Up to Rs. 15,000, repaid in 12 months",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "1st tranche loan of up to ₹15000 to be repaid in 12 months"
+   ]
+  },
+  {
+   "id": "Q38_hi",
+   "group": "Q38",
+   "scheme": "PM SVANidhi",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम स्वनिधि में पहली किश्त के ऋण की राशि और चुकौती अवधि क्या है?",
+   "answer_hint": "Up to Rs. 15,000, repaid in 12 months",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "1st tranche loan of up to ₹15000 to be repaid in 12 months"
+   ]
+  },
+  {
+   "id": "Q38_hg",
+   "group": "Q38",
+   "scheme": "PM SVANidhi",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM SVANidhi mein pehli tranche ke loan ki amount aur repayment period kya hai?",
+   "answer_hint": "Up to Rs. 15,000, repaid in 12 months",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "1st tranche loan of up to ₹15000 to be repaid in 12 months"
+   ]
+  },
+  {
+   "id": "Q39_en",
+   "group": "Q39",
+   "scheme": "PM SVANidhi",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What interest subsidy do PM SVANidhi vendors receive?",
+   "answer_hint": "7% per annum",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "interest subsidy at 7% per annum"
+   ]
+  },
+  {
+   "id": "Q39_hi",
+   "group": "Q39",
+   "scheme": "PM SVANidhi",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम स्वनिधि के तहत विक्रेताओं को कितनी ब्याज सब्सिडी मिलती है?",
+   "answer_hint": "7% per annum",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "interest subsidy at 7% per annum"
+   ]
+  },
+  {
+   "id": "Q39_hg",
+   "group": "Q39",
+   "scheme": "PM SVANidhi",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM SVANidhi ke under vendors ko kitni interest subsidy milti hai?",
+   "answer_hint": "7% per annum",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "interest subsidy at 7% per annum"
+   ]
+  },
+  {
+   "id": "Q40_en",
+   "group": "Q40",
+   "scheme": "PM SVANidhi",
+   "language": "en",
+   "type": "factoid",
+   "scenario": "EN→EN",
+   "question": "What is the initial credit limit of the credit card under PM SVANidhi?",
+   "answer_hint": "Rs. 10,000, later raised to Rs. 30,000",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "initially the credit limit will be ₹10000"
+   ]
+  },
+  {
+   "id": "Q40_hi",
+   "group": "Q40",
+   "scheme": "PM SVANidhi",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→EN",
+   "question": "पीएम स्वनिधि के तहत क्रेडिट कार्ड की शुरुआती क्रेडिट सीमा कितनी है?",
+   "answer_hint": "Rs. 10,000, later raised to Rs. 30,000",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "initially the credit limit will be ₹10000"
+   ]
+  },
+  {
+   "id": "Q40_hg",
+   "group": "Q40",
+   "scheme": "PM SVANidhi",
+   "language": "hinglish",
+   "type": "factoid",
+   "scenario": "HG→EN",
+   "question": "PM SVANidhi ke under credit card ki shuruaati credit limit kitni hai?",
+   "answer_hint": "Rs. 10,000, later raised to Rs. 30,000",
+   "gold_source_docs": [
+    "bde957bc3a87fb001c05ddd09484edda.txt"
+   ],
+   "primary_key_phrases": [
+    "initially the credit limit will be ₹10000"
+   ]
+  },
+  {
+   "id": "HN01",
+   "group": "HN01",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "पीएमएफबीवाई में कटाई के बाद खेत में पड़ी फसल के नुकसान का आकलन अधिकतम कितने समय तक किया जाता है?",
+   "answer_hint": "2 सप्ताह (14 दिन)",
+   "gold_source_docs": [
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "अधिकतम 2 सप्ताह की अवधि (14 दिन)"
+   ]
+  },
+  {
+   "id": "HN02",
+   "group": "HN02",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "बीमा इकाई में अधिसूचित फसल की औसत उपज कितने वर्षों की औसत से निकाली जाती है?",
+   "answer_hint": "नवीनतम 7 वर्षों की औसत (दो घोषित आपदा वर्ष छोड़कर)",
+   "gold_source_docs": [
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "नवीनतम 7 वर्षों की औसत उपज"
+   ]
+  },
+  {
+   "id": "HN03",
+   "group": "HN03",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "बाधित बुआई/रोपण के अंतर्गत भुगतान तब मिलता है जब कितने प्रतिशत से अधिक क्षेत्र में बुआई नहीं हो पाती?",
+   "answer_hint": "75 प्रतिशत से अधिक",
+   "gold_source_docs": [
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "75 प्रतिशत से अधिक गैर बुआईकृत"
+   ]
+  },
+  {
+   "id": "HN04",
+   "group": "HN04",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "बैंकों को किसानों से एकत्रित प्रीमियम पर किस दर से सेवा प्रभार दिया जाता है?",
+   "answer_hint": "4 प्रतिशत",
+   "gold_source_docs": [
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "4 प्रतिशत की दर से सेवा प्रभार"
+   ]
+  },
+  {
+   "id": "HN05",
+   "group": "HN05",
+   "scheme": "PMFBY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "सूचना मिलने के बाद नुकसान मूल्यांकनकर्ता की नियुक्ति कितने घंटों के भीतर की जाती है?",
+   "answer_hint": "48 घंटे",
+   "gold_source_docs": [
+    "OperationalGuidelines_PMFBY_Hindi.txt"
+   ],
+   "primary_key_phrases": [
+    "48 घंटों के भीतर नुकसान मूल्यांकनकर्ता की नियुक्ति"
+   ]
+  },
+  {
+   "id": "HN06",
+   "group": "HN06",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "पीएमएमवीवाई में गर्भधारण के कितने दिन बाद मातृत्व लाभ का कोई दावा स्वीकार नहीं किया जाता?",
+   "answer_hint": "730 दिन",
+   "gold_source_docs": [
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "730 दिन बाद",
+    "730 दिन के बाद"
+   ]
+  },
+  {
+   "id": "HN07",
+   "group": "HN07",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "पीएमएमवीवाई में शर्तें पूरी होने और दावा जमा करने के बाद अधिकतम कितने दिन में किश्त का भुगतान होना चाहिए?",
+   "answer_hint": "30 दिन",
+   "gold_source_docs": [
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "30 दिन के अंदर पात्र लाभार्थी के खाते में"
+   ]
+  },
+  {
+   "id": "HN08",
+   "group": "HN08",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "पीएमएमवीवाई की दूसरी किश्त का दावा करने के लिए कौन-सा फॉर्म भरना होता है?",
+   "answer_hint": "फॉर्म-1 बी",
+   "gold_source_docs": [
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "फॉर्म-1 बी प्रस्तुत करना होगा"
+   ]
+  },
+  {
+   "id": "HN09",
+   "group": "HN09",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "पीएमएमवीवाई में गर्भावस्था का प्रारंभिक पंजीकरण एलएमपी की तारीख से कितने दिनों के भीतर होना चाहिए?",
+   "answer_hint": "150 दिन",
+   "gold_source_docs": [
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "150 दिन के अंदर",
+    "150 दिनों के भीतर"
+   ]
+  },
+  {
+   "id": "HN10",
+   "group": "HN10",
+   "scheme": "PMMVY",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "पीएमएमवीवाई में एमसीपी कार्ड में पंजीकरण का प्रमाण स्वास्थ्य विभाग के किस रैंक के अधिकारी द्वारा प्रमाणित होना चाहिए?",
+   "answer_hint": "एएनएम से कम रैंक का नहीं",
+   "gold_source_docs": [
+    "PMMVY GuideLine-08122017.txt"
+   ],
+   "primary_key_phrases": [
+    "रैंक एएनएम से कम न हो"
+   ]
+  },
+  {
+   "id": "HN11",
+   "group": "HN11",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "मॉडिफाइड इंटरेस्ट सबवेंशन स्कीम के तहत केसीसी ऋण की अधिकतम सीमा बढ़ाकर कितनी कर दी गई है?",
+   "answer_hint": "5 लाख रुपये",
+   "gold_source_docs": [
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "बढ़ाकर 5 लाख रुपये कर दी गई है"
+   ]
+  },
+  {
+   "id": "HN12",
+   "group": "HN12",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "केसीसी के तहत हर उधारकर्ता के लिए संपाश्विक-मुक्त ऋण की सीमा कितनी कर दी गई है?",
+   "answer_hint": "2 लाख रुपये",
+   "gold_source_docs": [
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "2 लाख रुपये कर दिया गया है"
+   ]
+  },
+  {
+   "id": "HN13",
+   "group": "HN13",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "देशभर में कितने किसान क्रेडिट कार्ड सक्रिय हैं?",
+   "answer_hint": "7.72 करोड़ से ज़्यादा",
+   "gold_source_docs": [
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "7.72 करोड़"
+   ]
+  },
+  {
+   "id": "HN14",
+   "group": "HN14",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "किसान ऋण पोर्टल (केआरपी) कब लॉन्च किया गया?",
+   "answer_hint": "सितंबर 2023",
+   "gold_source_docs": [
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "सितंबर 2023"
+   ]
+  },
+  {
+   "id": "HN15",
+   "group": "HN15",
+   "scheme": "KCC",
+   "language": "hi",
+   "type": "factoid",
+   "scenario": "HI→HI",
+   "question": "किसान क्रेडिट कार्ड योजना किस वर्ष आरंभ की गई थी?",
+   "answer_hint": "1998",
+   "gold_source_docs": [
+    "doc2026311820401.txt"
+   ],
+   "primary_key_phrases": [
+    "1998 में आरंभ"
+   ]
+  }
+ ]
+}

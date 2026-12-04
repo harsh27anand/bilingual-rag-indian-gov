@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+
+01_DATASET/01_RAW_PDFS/
+01_DATASET/02_EXTRACTED_TEXT/
+01_DATASET/03_CLEANED_TEXT/
+03_VECTOR_STORES/
+*.pkl
+*.faiss
+*.npy
